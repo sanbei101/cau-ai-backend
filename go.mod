@@ -3,7 +3,7 @@ module github.com/sanbei101/cau-ai-backend
 go 1.26.10
 
 require (
-	github.com/gin-contrib/cors v1.7.12
+	github.com/gin-contrib/cors v1.7.13
 	github.com/gin-gonic/gin v1.13.0
 	github.com/go-playground/validator/v10 v10.30.6
 	github.com/google/uuid v1.6.0
